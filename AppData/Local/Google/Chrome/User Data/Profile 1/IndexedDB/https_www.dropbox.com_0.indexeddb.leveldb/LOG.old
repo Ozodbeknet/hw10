@@ -1,0 +1,12 @@
+2025/06/26-18:32:18.902 1f70 Reusing MANIFEST C:\Users\intel\AppData\Local\Google\Chrome\User Data\Profile 1\IndexedDB\https_www.dropbox.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/06/26-18:32:18.902 1f70 Recovering log #4
+2025/06/26-18:32:18.902 1f70 Reusing old log C:\Users\intel\AppData\Local\Google\Chrome\User Data\Profile 1\IndexedDB\https_www.dropbox.com_0.indexeddb.leveldb/000004.log 
+2025/06/26-18:33:54.625 1f70 Level-0 table #8: started
+2025/06/26-18:33:54.646 1f70 Level-0 table #8: 1055136 bytes OK
+2025/06/26-18:33:54.648 1f70 Delete type=0 #4
+2025/06/26-18:33:55.468 1fd8 Compacting 1@1 + 1@2 files
+2025/06/26-18:33:55.490 1fd8 Generated table #9@1: 418 keys, 53931 bytes
+2025/06/26-18:33:55.490 1fd8 Compacted 1@1 + 1@2 files => 53931 bytes
+2025/06/26-18:33:55.492 1fd8 compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/06/26-18:33:55.492 1fd8 Delete type=2 #5
+2025/06/26-18:33:55.492 1fd8 Delete type=2 #8

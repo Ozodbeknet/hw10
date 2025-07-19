@@ -1,0 +1,134 @@
+{
+   "checksum": "132265e282eedd863609bd1b573a574c",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "13328880606755440",
+            "date_last_used": "13338621195187732",
+            "guid": "8829ff18-b4ec-452d-9ebc-9031e1c8d754",
+            "id": "5",
+            "name": "Яндекс Маркет",
+            "type": "url",
+            "url": "https://market.yandex.ru/?from=dist_bookmarks&win=594&clid=2437922-801"
+         }, {
+            "date_added": "13287060766832635",
+            "date_last_used": "0",
+            "guid": "b52d8d55-06b9-40a3-8be6-b0f98a80722a",
+            "id": "6",
+            "name": "Авиабилеты",
+            "type": "url",
+            "url": "https://avia.yandex.ru/?win=525&clid=2413875-193&utm_source=distribution&utm_medium=bookmark&utm_campaign=ru"
+         }, {
+            "date_added": "13287060766832687",
+            "date_last_used": "13349994496029683",
+            "guid": "c165e9e4-8e81-4bcd-96c4-ab9ab92ceaf9",
+            "id": "7",
+            "name": "Яндекс",
+            "type": "url",
+            "url": "https://www.yandex.ru/?win=525&clid=2413875-193&from=dist_bookmark"
+         }, {
+            "date_added": "13287060766832720",
+            "date_last_used": "13313240234387852",
+            "guid": "65269548-54ad-44d1-90df-acfbeed6212c",
+            "id": "8",
+            "name": "Авиабилеты",
+            "type": "url",
+            "url": "https://avia.yandex.ru/?win=525&clid=2413875-193&utm_source=distribution&utm_medium=bookmark&utm_campaign=ru"
+         }, {
+            "date_added": "13287060766832750",
+            "date_last_used": "13349691286983155",
+            "guid": "3251488d-256b-4b16-a1cb-176d74b4b130",
+            "id": "9",
+            "name": "Яндекс",
+            "type": "url",
+            "url": "https://www.yandex.ru/?win=525&clid=2413875-193&from=dist_bookmark"
+         } ],
+         "date_added": "13395421155797023",
+         "date_last_used": "0",
+         "date_modified": "13328880606755440",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Панель закладок",
+         "type": "folder"
+      },
+      "other": {
+         "children": [  ],
+         "date_added": "13395421155797027",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Другие закладки",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [ {
+            "date_added": "13328880606755662",
+            "date_last_used": "0",
+            "guid": "f31e09fe-36d6-4985-966d-9d68266fcff8",
+            "id": "10",
+            "name": "Яндекс Маркет",
+            "type": "url",
+            "url": "https://market.yandex.ru/?from=dist_bookmarks&win=594&clid=2437922-801"
+         }, {
+            "date_added": "13287060766832795",
+            "date_last_used": "0",
+            "guid": "5a8b631c-37d9-48c0-922d-9aa6f0fe0a21",
+            "id": "11",
+            "name": "Авиабилеты",
+            "type": "url",
+            "url": "https://avia.yandex.ru/?win=525&clid=2413875-193&utm_source=distribution&utm_medium=bookmark&utm_campaign=ru"
+         }, {
+            "date_added": "13287060766832830",
+            "date_last_used": "0",
+            "guid": "d8ce9d27-286a-4915-8f0f-38b5aa252548",
+            "id": "12",
+            "name": "Яндекс",
+            "type": "url",
+            "url": "https://www.yandex.ru/?win=525&clid=2413875-193&from=dist_bookmark"
+         }, {
+            "date_added": "13317019429556126",
+            "date_last_used": "0",
+            "guid": "b3ace3d5-2c29-436b-af2a-03918f45ca30",
+            "id": "13",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "кашкирлар макони ТУЗОК узбек тилида 100 205 кисмлари тулик куриш бепул — Яндекс: нашлось 5 млн результатов",
+            "type": "url",
+            "url": "https://yandex.ru/search/?text=%D0%BA%D0%B0%D1%88%D0%BA%D0%B8%D1%80%D0%BB%D0%B0%D1%80+%D0%BC%D0%B0%D0%BA%D0%BE%D0%BD%D0%B8+%D0%A2%D0%A3%D0%97%D0%9E%D0%9A+%D1%83%D0%B7%D0%B1%D0%B5%D0%BA+%D1%82%D0%B8%D0%BB%D0%B8%D0%B4%D0%B0+100+205+%D0%BA%D0%B8%D1%81%D0%BC%D0%BB%D0%B0%D1%80%D0%B8+%D1%82%D1%83%D0%BB%D0%B8%D0%BA+%D0%BA%D1%83%D1%80%D0%B8%D1%88+%D0%B1%D0%B5%D0%BF%D1%83%D0%BB&lr=101425&clid=2413875-193"
+         }, {
+            "date_added": "13334430262131444",
+            "date_last_used": "0",
+            "guid": "ad67ecb4-f28e-45d3-b043-4c915b26e814",
+            "id": "14",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Новая вкладка",
+            "type": "url",
+            "url": "chrome://newtab/"
+         }, {
+            "date_added": "13392326069075291",
+            "date_last_used": "0",
+            "guid": "4855ee52-df53-4870-b45e-ed33ba466341",
+            "id": "15",
+            "meta_info": {
+               "power_bookmark_meta": ""
+            },
+            "name": "Offline Student Panel",
+            "type": "url",
+            "url": "https://erp.student.najottalim.uz/my-groups/chapters/1575/lesson/55753/staff/1575"
+         } ],
+         "date_added": "13395421155797028",
+         "date_last_used": "0",
+         "date_modified": "13392326069075291",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Мобильные закладки",
+         "type": "folder"
+      }
+   },
+   "sync_metadata": "CmEKQQiIgQISOyAAkgE2CjQKDmNocm9tZV9zeW5jX2JtEgU1MSFibRoSCWYYt/t4OAYAEWYYt/t4OAYAKQDFt/t4OAYAEgAqGG5PUzRQdXYvQlQ3bm9KalhDM0xKaGc9PUgDEsMBCAISvgEKHFljU1RvbnZFU1B3cUNzNEwyY3JWaHY2OEw5OD0SZlo6QURxdEFad0FqOUtsQ2dkVmpBa1VmQjU1MXNoUkNFSWNiTldabzlHQmovMmRveEVEam1KaGhxTUNQK0xHaDV1bitZOHg4TkV4L0RBWXFFbVBzYnVGTHVNU3dETjJTaTRMOXc9PRgAIAAoADC7n6z5jI+OAzgAQABKHG9QVmtod0JSYlY2NUtDV1IyK0lPTkhXb091OD1aAGUAAAAAEqsBCAESpgEKHHl4Si82ZnZrZWNyN2twNUVRekI0dFdMcGRiRT0STlo6QURxdEFaelFJb1pBQjVvbUxHenUwU3NrcnR3ZnlXSXF0US90UkhQdUZXUjNJSzFjaFlYVVRacXBjcTViRWQzQ0phTVIwSnhIYURsahgAIAAoADC7n6z5jI+OAzgAQABKHGFSQ1dMZ2hGOWI1SW5xS0lEdnVKL2p2UWtGYz1aAGUAAAAAEusBCAUS5gEKHFJFL01UWlJ1RFNiNUNGU3hQZU5WK2MxazVMdz0SZlo6QURxdEFaeXhMclRFYUxNMHZmM0Rka3EvMmZFVDlVbXVLNVQzRmE3ekhnUDExSjN0YmtHaWpVd001a2lCdVBwTHhUczFUWWtxemtkNkkvQzhKYTVHdFJVa1VpV3ZoN043TFE9PRgAIAEoATCt/uvdj4+OAziB4oTj7jJA8rLX5foyShxuSTMycXk5ck50VnJpMS9NaFhuRHJvTGJud1E9Wh4iHG13alZpRXBTc1FLaVE0YmQydVBzcGZoaEViMD1lAAAAABLsAQgNEucBChw3WG9lb2tmQjlaaGt4ckd1K2hmMDB5emIyY0E9EmZaOkFEcXRBWnl4THJURWFMTTB2ZjNEZGtxLzJmRVRqYkF0aGVZUlRSRytCZEtIUEVWTWpSUXNYOXVZZ21sVFcxaEFmVTJzR21tWFE3enhsdi9lSzE2akVZRzQxdDQ1Sk9pUHpBPT0YACAAKAAw2aGS3bWxjQM4geKE4+4yQIHihOPuMkocMkh3Nmd2K3lLYzkxSHdMUU5qTUxISEpkMEhRPVofIh3vV29ZYVl5cFpRNTNTdGJFZzZSa2tFM051eks0PWVRapU6EsMBCAMSvgEKHG5qZ0R1ODhlQ3J2WHA4NnBEN2ZIR2NxRnA4OD0SZlo6QURxdEFaelJaQVZyVmNrcVQ1bGVjc3lNUENDWkRzM2d5ZDZTTzk1Q3dmRDhuUG9yZHR6QWNUdjBNblNYTXZkOEFJRDFBa3E1bTZvaGZPN3Q4eXo2bDlZWThRNUpZQXFCb0E9PRgAIAAoADC7n6z5jI+OAzgAQABKHHl6TkIwMWNuNTRBN2NSVTB1VCsvUGdtVHRVbz1aAGUAAAAAEusBCAYS5gEKHEdvL3FyTXVteTk0UlZiR2IvWnlmZ2YxWUtURT0SZlo6QURxdEFaeXhMclRFYUxNMHZmM0Rka3EvMmZFVGVBRUdZYVIyUWF3aVBWQXVtbEhhcktMVUJoN084MGlvK0R3MnpEa0FFbktGWlBHUjZSQUgxNG90NWQ2K1FPd3psSEU3cFE9PRgAIAEoATCt/uvdj4+OAziB4oTj7jJA8rLX5foyShx2cXQvbGJGMDNEOU5NN1VXNnlJRmlyM21sWms9Wh4iHG9lblVhd3dObzlmYXdOOGI5dFQxN2drWjM4ST1lAAAAABLsAQgHEucBChx1OEE3dmxGZ3hnUXRXSU9oQVE0NGtwNlRObXc9EmZaOkFEcXRBWnl4THJURWFMTTB2ZjNEZGtxLzJmRVRQV1FWdXl6RzJlRHZkTW5SOUlINVpZTTYyb0hheDdXQjBxK0ZmYVVtTjRYVks2cWxHT0syVDBMMmR4czZGN09iUDl1azd3PT0YACABKAEwrf7r3Y+PjgM4geKE4+4yQPKy1+X6MkocRklsWi9EZzJUa29sUS9mazd0QlliTnVwcTA0PVofIh23RUhWWFplZDhkTzJOV1RLOWhpWEVYRTBsNzRrPWUAAAAAEuwBCA8S5wEKHHI4NXNPUDdzVUhlbGFIYVZaR2kyYzIxVVdvMD0SZlo6QURxdEFaeXhMclRFYUxNMHZmM0Rka3EvMmZFVE91VkZNeXl0M3d4Y01CcU9qTUZ3Uk5pRTEwZ3RQenZITldhMVNNK2UwQUt3dDhJdUVPMnF5cVBWRUVORzBTbG4zRlBqMnc9PRgAIAAoADDMn4nsmbWNAzjTxoCh7zJA08aAoe8yShxEdlFzUzRMSzBCOHZmWGRxSk4vclFwQmM0MjQ9Wh8iHftERTZLWFJWZWtia0ExMVFQVENJZWRJYWIvMW89ZQAAAAAS6wEIChLmAQocTTZad2MvUUhNVEhWVjlKN3pyYUJlVVV0TElBPRJmWjpBRHF0QVp5eExyVEVhTE0wdmYzRGRrcS8yZkVUWldVVXJJUXZJczFIU2UvZzFjTVV2U1l6bHYzL0Rzc1lCZm9uK2o0Tkt1cFoxdmZEaGdvTmFQalRLVWxpbjQzRzkrUnhTZz09GAAgACgAMNmhkt21sY0DOIHihOPuMkCB4oTj7jJKHDlHME5Hak1JL1U1UnA1VGZNbWlKYmphRitXYz1aHiIceVhqaFdtQXA0Y1ZVd2FtV3JaditvK3M2UFVzPWVwIMrzEuwBCAkS5wEKHFhZNDRqUkNFR1NwZktzUFFIL3V3K2wwNjBDUT0SZlo6QURxdEFaeXhMclRFYUxNMHZmM0Rka3EvMmZFVHZJeE0yRlErMFZUZ0pxTnVsYnptV2ttN211R29BclRxRzFBdFo0S1pHbm05MERzQjJ6bDFlNlRXZXFHd1dGd2ZXN0huMnc9PRgAIAEoATCt/uvdj4+OAziB4oTj7jJA87LX5foyShxzeXF3N0NNbitqek5VL0NCWFJPcFRxckxTeHM9Wh8iHe01b0ZBd0tLWWtUaXc5UDRIK3VHK1hhcWl5blk9ZQAAAAAS7AEICxLnAQoccjBaclNFNE1FQWJJdlYvSTVRU0gvWmxud0xjPRJmWjpBRHF0QVp5eExyVEVhTE0wdmYzRGRrcS8yZkVURDVsWlFkVXlRVm1TVm04WEVFdXNCYTZlbVRGWXd6VnZSSVdrakxYMTRzTHhYZDhUREk1MmxQY1NENGVyQ3c4K090eEdRQT09GAAgACgAMNmhkt21sY0DOIHihOPuMkCB4oTj7jJKHFhrbUgvaXcyUS83WEM2RXk1SXBPT1lQZVVGMD1aHyIdvFJkdDVBVHppOVF5TGRVc3BTSlNDR3grRnBtRT1l7fa5fBLsAQgMEucBChxjSlpDUHpXS0NvZmdoY3RBeXBFeVR2Zy9QTHM9EmZaOkFEcXRBWnl4THJURWFMTTB2ZjNEZGtxLzJmRVRUQ3NadElCMHZjaDc5VFZGMENFZGxaWk1PeUNvbzk0Z2lWU0d4NXR0b0JMdkpsNC95VFdaNnYvR3lUSzRSNWdsc01ZcENnPT0YACAAKAAw2aGS3bWxjQM4geKE4+4yQIHihOPuMkocRzNSY2J2VTFYTFRpL3BiTTFTOUJST0lneERzPVofIh3eQ3hoN3Fsay9kWS9rNkpXb0tjQ0VmY1RmM05VPWX4WfEiEuwBCAgS5wEKHDk2MEljaUI0UTAxeVo1WlNYQUhERTFQNGo1UT0SZlo6QURxdEFaeXhMclRFYUxNMHZmM0Rka3EvMmZFVERjQ2w3TDBUMlgxT2szclk2WWJzeVFCR1Rid3htZmFSVEk4d0hTdlp0aUlSVjJiZU9xV3Y5Z0pydXcvdnNWKzNvbDJrYmc9PRgAIAEoATCt/uvdj4+OAziB4oTj7jJA8rLX5foyShxMWDA0V2NQTUswTElqblJxck5HQTNCVGE5Sms9Wh8iHdtoOWpzZGc1cVROQUJEcTdjQjViSEFiVGpPdUU9ZQAAAAAS7AEIDhLnAQocYzhiallXUnhYVnpDeEdDM3B6QjE3bEJRVHlFPRJmWjpBRHF0QVp5eExyVEVhTE0wdmYzRGRrcS8yZkVUeTNnKzU4KyszbVc2eTVGT3lTSmlFM040bWtMZGVLODEwdDcwK0l6WGRiMVJHWG95eTF1RnNtaUV2bDFodkZmb3RYMGpUQT09GAAgACgAMNmhkt21sY0DOIHihOPuMkCB4oTj7jJKHE8rSE1hczBvRFV1N0huZmNkU3JMUlFMLzZGcz1aHyId91JkRW5aR2dPNFA1M2tFZ0hkNVM1eDNsYWRPYz1lAAAAADABOAA=",
+   "version": 1
+}

@@ -1,0 +1,6 @@
+2025/06/30-13:34:42.103 25e0 Creating DB C:\Users\intel\AppData\Local\Google\Chrome\User Data\Profile 1\IndexedDB\https_olcha.uz_0.indexeddb.leveldb since it was missing.
+2025/06/30-13:34:42.106 25e0 Reusing MANIFEST C:\Users\intel\AppData\Local\Google\Chrome\User Data\Profile 1\IndexedDB\https_olcha.uz_0.indexeddb.leveldb/MANIFEST-000001
+2025/06/30-13:34:42.144 277c Level-0 table #5: started
+2025/06/30-13:34:42.146 277c Level-0 table #5: 655 bytes OK
+2025/06/30-13:34:42.148 277c Delete type=0 #3
+2025/06/30-13:34:42.148 277c Manual compaction at level-0 from '\x00\x01\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at (end)
